@@ -9,7 +9,7 @@ Here are some ideas to get you started:
 - 🔭 I’m currently working on the <h6><img align="center" src="icons/currency-exchange-svgrepo-com.svg" alt="andrii1406" height="24" width="24" /> finance accounting system for the currency exchange chain <h6>
 - 🌱 I’m currently use **Rest API, Java 17, Spring 6 (Core, Security), Spring Boot 3 (Thymeleaf Template Generator), Hibernate 6 (HQL/JPQL, MySQL, SQLite), EcmaScript 6 (Promises), Angular 15, Typescript 4.9, HTML5, CSS3, Git, Postman**
 - 📫 How to reach me: **yuhim.andrey@gmail.com**
-- 🌍 I speak Ukrainian (native), Russian (sesond), English (A2), German (A1)
+- 🌍 I speak German — B2 (certified), English — B1, Ukrainian — Native, Russian — Second language
 
 ### Connect with me:
 <p align="left">
